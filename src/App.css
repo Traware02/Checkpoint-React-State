@@ -1,38 +1,93 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.app-container {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 1.5rem;
+  background: radial-gradient(circle at top, #1c2340 0%, #05070f 100%);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 2rem;
 }
 
-.App-link {
-  color: #61dafb;
+.timer-badge {
+  color: #ffce3c;
+  font-size: 1rem;
+  background: rgba(255, 206, 60, 0.1);
+  border: 1px solid rgba(255, 206, 60, 0.4);
+  padding: 0.5rem 1.2rem;
+  border-radius: 999px;
+  letter-spacing: 0.3px;
 }
 
-@keyframes App-logo-spin {
+.toggle-btn {
+  background: linear-gradient(135deg, #ffce3c, #ff9f1c);
+  color: #1c2340;
+  font-weight: 700;
+  border: none;
+  padding: 0.7rem 1.8rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.toggle-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 159, 28, 0.35);
+}
+
+.toggle-btn:active {
+  transform: translateY(0);
+}
+
+.profile-card {
+  background: #10152b;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 2rem;
+  max-width: 380px;
+  text-align: center;
+  color: #f5f6fa;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 0.35s ease;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffce3c;
+  margin-bottom: 1rem;
+}
+
+.profile-name {
+  margin: 0;
+  font-weight: 800;
+}
+
+.profile-profession {
+  color: #ffce3c;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0.3rem 0 1rem;
+}
+
+.profile-bio {
+  color: #c7cbe0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+@keyframes fadeIn {
   from {
-    transform: rotate(0deg);
+    opacity: 0;
+    transform: translateY(10px);
   }
   to {
-    transform: rotate(360deg);
+    opacity: 1;
+    transform: translateY(0);
   }
 }
